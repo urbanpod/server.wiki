@@ -1,3 +1,3 @@
-Welcome to the pod-prototype wiki!
+Welcome to the Wiki. Here's a poor excuse for a Table of Contents.
 - [Basics](https://github.com/podtogether/pod-test-prototype/wiki/Basics)
 - [Testing](https://github.com/podtogether/pod-test-prototype/wiki/Testing)
