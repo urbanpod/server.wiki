@@ -16,9 +16,13 @@
     npm install
     ```
     
-3. Run gulp
+3. Run gulp:
 
     ```
+    # If you need to, you might have to build first.
+    gulp build
+
+    # Then proceed using gulp in most situations.
     gulp
     ```
 
