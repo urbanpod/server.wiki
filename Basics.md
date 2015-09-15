@@ -1,8 +1,7 @@
 
 ## Requirements ##
-- node & npm - [installer](https://nodejs.org/en/)
+- node & npm - [Installation](https://nodejs.org/en/)
 - gulp - `sudo npm install -g gulp`
-- .jshintrc - [file](http://sebastiandahlgren.se/2014/05/23/javascript-linting-in-atom/)
 
 ## Getting Started ##
 1. Clone the repo:
