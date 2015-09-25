@@ -6,4 +6,5 @@
 - [Testing](https://github.com/podtogether/pod-test-prototype/wiki/Testing)
 
 ### Misc
-- [Colony](https://github.com/podtogether/pod-test-prototype/wiki/Testing): code visualization
+- [Colony](https://github.com/podtogether/pod-test-prototype/wiki/Testing):
+  code visualization

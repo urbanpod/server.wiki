@@ -22,7 +22,7 @@ $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
 $ USER=$(whoami)
 $ sudo -u $USER createuser -s admin # Create superuser called admin
 $ sudo -u $USER createdb -O admin podbase # Create database named podbase owned by admin
-$ sudo -u $USER createdb -O admin podbasetest 
+$ sudo -u $USER createdb -O admin podbasetest
 ```
 
 ### Setting up .env

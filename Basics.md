@@ -1,30 +1,30 @@
-
 ## Requirements ##
 - node & npm - [Installation](https://nodejs.org/en/)
 - gulp - `sudo npm install -g gulp`
 
 ## Getting Started ##
+
 1. Clone the repo:
 
-    ```bash
-    git clone git@github.com:podtogether/pod-test-prototype.git
-    ```
+```bash
+git clone git@github.com:podtogether/pod-test-prototype.git
+```
+
 2. Install packages:
 
-    ```bash
-    npm install
-    ```
-    
+```bash
+npm install
+```
+
 3. Run gulp:
 
-    ```
-    # If you need to, you might have to build first.
-    gulp build
+```
+# If you need to, you might have to build first.
+gulp build
 
-    # Then proceed using gulp in most situations.
-    gulp
-    ```
-
+# Then proceed using gulp in most situations.
+gulp
+```
 
 ## Gulp Overview ##
 
@@ -33,5 +33,5 @@
 - Concatenate JavaScript. (Reduce HTTP Requests!)
 - Minify and rename said concatenated files. (Every little bit counts!)
 
-`gulpfile.js` contains the gulp task configuration where tasks are defined to 
+`gulpfile.js` contains the gulp task configuration where tasks are defined to
 be run.
