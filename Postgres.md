@@ -16,13 +16,21 @@ $ ln -sfv /usr/local/opt/postgresql/*.plist ~/Library/LaunchAgents
 $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
 ```
 
-
 ### Setting up a database
 ```bash
-$ USER=$(whoami)
-$ sudo -u $USER createuser -s admin # Create superuser called admin
-$ sudo -u $USER createdb -O admin podbase # Create database named podbase owned by admin
-$ sudo -u $USER createdb -O admin podbasetest
+sudo -i -u postgres # Switches your (Linux) account to `postgres`.
+createuser --interactive # Allows you to interactively create a user.
+
+# Make a user called <YOUR SYSTEM USERNAME> as superuser.
+# Also make a superuser called `admin`.
+
+# This gives your permission to log in using `psql` without needing to switch to the `postgres` user.
+createdb -O <YOUR SYSTEM USERNAME> <YOUR SYSTEM USERNAME>
+
+createdb -O admin podbase # Create database named podbase owned by admin.
+createdb -O admin podbasetest.
+
+exit # Now log out of `postgres`.
 ```
 
 ### Setting up .env
