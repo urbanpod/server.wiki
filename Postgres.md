@@ -33,6 +33,8 @@ createdb -O admin podbasetest.
 exit # Now log out of `postgres`.
 ```
 
+A great tutorial on how to set up Postgres properly, if these instructions fail, can be found here: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04
+
 ### Setting up .env
 ```bash
 $ touch .env
