@@ -18,17 +18,14 @@ $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
 
 ### Setting up a database
 ```bash
-sudo -i -u postgres # Switches your (Linux) account to `postgres`.
-createuser --interactive # Allows you to interactively create a user.
+# Start Postgresql service
+sudo service postgresql start
 
-# Make a user called <YOUR SYSTEM USERNAME> as superuser.
-# Also make a superuser called `admin`.
-
-# This gives your permission to log in using `psql` without needing to switch to the `postgres` user.
-createdb -O <YOUR SYSTEM USERNAME> <YOUR SYSTEM USERNAME>
-
-createdb -O admin podbase # Create database named podbase owned by admin.
-createdb -O admin podbasetest.
+# Create roles and admins
+sudo -u postgres createuser -s admin
+sudo -u postgres psql -c "ALTER USER admin WITH PASSWORD 'password';" && \
+sudo -u postgres createdb -O admin podbase
+sudo -u postgres createdb -O admin podbasetest
 
 exit # Now log out of `postgres`.
 ```
